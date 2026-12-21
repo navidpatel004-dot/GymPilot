@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "GymPilot",
+    "slug": "gympilot",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "android": {
+      "package": "com.gympilot.app",
+      "versionCode": 1,
+      "adaptiveIcon": { "backgroundColor": "#080D0B" }
+    },
+    "plugins": ["expo-secure-store"],
+    "extra": { "eas": { "projectId": "REPLACE_WITH_YOUR_EAS_PROJECT_ID" } }
+  }
+}
